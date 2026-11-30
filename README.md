@@ -36,7 +36,7 @@
 
 ## Prérequis
 
-- Dolibarr >= 11.0 (branche `20.0` : Dolibarr 20.0).
+- Dolibarr >= 14.0 (branche `20.0` : Dolibarr 20.0).
 - Modules MMI : `mmicommon`. **`mmicommon` doit être activé en premier.**
 
 ## Prérequis cœur (fork MMI)

@@ -176,7 +176,7 @@ class ActionsMMIFilters extends MMI_Actions_1_0
 			if (GETPOST('search_no_user', 'bool'))
 				$print .= ' LEFT JOIN '.MAIN_DB_PREFIX.'element_contact as c2 ON c2.element_id=p.rowid AND c2.fk_c_type_contact=31';
 			if (GETPOST('search_product_ref')) {
-				$sall = trim((GETPOST('search_all', 'alphanohtml') != '') ?GETPOST('search_all', 'alphanohtml') : GETPOST('sall', 'alphanohtml'));
+				$sall = trim(GETPOST('search_all', 'alphanohtml'));
 				$search_product_category = GETPOST('search_product_category', 'int');
 				if(!($sall || $search_product_category>0))
 					$print .= ' LEFT JOIN '.MAIN_DB_PREFIX."propaldet as pd ON pd.fk_propal=p.rowid";
@@ -204,7 +204,7 @@ class ActionsMMIFilters extends MMI_Actions_1_0
 		if ($this->in_context($parameters, ['invoicelist']))
 		{
 			if (GETPOST('search_product_ref')) {
-				$sall = trim((GETPOST('search_all', 'alphanohtml') != '') ?GETPOST('search_all', 'alphanohtml') : GETPOST('sall', 'alphanohtml'));
+				$sall = trim(GETPOST('search_all', 'alphanohtml'));
 				$search_product_category = GETPOST('search_product_category', 'int');
 				if(!($sall || $search_product_category>0))
 					$print .= ' LEFT JOIN '.MAIN_DB_PREFIX."facturedet as pd ON pd.fk_facture=f.rowid";
@@ -232,7 +232,7 @@ class ActionsMMIFilters extends MMI_Actions_1_0
 		if ($this->in_context($parameters, ['orderlist']))
 		{
 			if (GETPOST('search_product_ref')) {
-				$sall = trim((GETPOST('search_all', 'alphanohtml') != '') ?GETPOST('search_all', 'alphanohtml') : GETPOST('sall', 'alphanohtml'));
+				$sall = trim(GETPOST('search_all', 'alphanohtml'));
 				$search_product_category = GETPOST('search_product_category', 'int');
 				if(!($sall || $search_product_category>0))
 					$print .= ' LEFT JOIN '.MAIN_DB_PREFIX."commandedet as pd ON pd.fk_commande=c.rowid";
